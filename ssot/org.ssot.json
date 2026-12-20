@@ -1,0 +1,64 @@
+{
+  "schema": "wellmanifest.project-ssot/v1",
+  "id": "onitok-com.org",
+  "name": "Onitok organization SSOT",
+  "version": "0.1.0",
+  "purpose": "Define canonical repository boundaries and adopted Wellmanifest standards across the onitok-com GitHub organization.",
+  "placement": {
+    "home": "subactor",
+    "shape": "domain_pack",
+    "runtimeOwner": "subactor",
+    "adopt": [
+      "wellmanifest/project-ssot",
+      "wellmanifest/new-project"
+    ]
+  },
+  "owners": [
+    {
+      "kind": "repository",
+      "id": "github:onitok-com/.github"
+    }
+  ],
+  "policy": {
+    "kind": "project_policy",
+    "descriptionIsProjection": true,
+    "readmeAuthority": "generated_from_document",
+    "unknownPolicy": "reject",
+    "effectModel": "propose-only",
+    "analyzerTreatAsDebtUntilInterview": false,
+    "adoptDoesNotImplyHome": true,
+    "forbid": [
+      "treat_readme_as_authority",
+      "treat_analyzer_as_debt",
+      "infer_home_from_adopt",
+      "runtime_service_in_wellmanifest",
+      "crawl_live_repository",
+      "copy_adopted_standard"
+    ],
+    "actions": [
+      { "do": "use_document_as_ssot" },
+      { "do": "map_adopted_standard" },
+      { "do": "record_evidence_digest" }
+    ]
+  },
+  "adopted": [
+    { "standard": "wellmanifest.project-ssot", "relation": "maps-to" },
+    { "standard": "wellmanifest.new-project", "relation": "maps-to" }
+  ],
+  "evidence": [
+    {
+      "id": "org-profile",
+      "kind": "readme",
+      "path": "profile/README.md",
+      "precedence": 48,
+      "role": "facade"
+    }
+  ],
+  "relations": [],
+  "packaging": {
+    "kind": "none",
+    "path": "profile/README.md"
+  },
+  "questions": [],
+  "conflicts": []
+}
