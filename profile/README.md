@@ -7,7 +7,10 @@
 | Repozytorium | Odpowiedzialność (SSOT) | Zaadoptowane standardy (`wellmanifest/*`) |
 | --- | --- | --- |
 | [onitok-com/onitok-com](https://github.com/onitok-com/onitok-com) | Publiczna witryna ofertowa ([onitok.com](https://onitok.com)), strony prawne `/legal/*`, publikacja Plesk oraz katalog komercyjny | `legal-lifecycle`, `product-lifecycle`, `saas-lifecycle`, `project-ssot`, `new-project` |
-| [onitok-com/local-box](https://github.com/onitok-com/local-box) | On-Premise Appliance (Docker Compose: Caddy, CoreDNS, PersonAuth, Lockerless, SubAuth) + Cyfrowy Bliźniak Sieci (E2E 443 & 8443) | `auth-lifecycle`, `authority-lifecycle`, `data-plane`, `data-gateway`, `project-ssot`, `new-project` |
+| [onitok-com/local-box](https://github.com/onitok-com/local-box) | Czysty produkcyjny stos On-Premise (`compose.yml`: Caddy, PersonAuth, Lockerless, SubAuth) | `auth-lifecycle`, `authority-lifecycle`, `data-plane`, `data-gateway`, `project-ssot`, `new-project`, `poa` |
+| [onitok-com/net-twin](https://github.com/onitok-com/net-twin) | Cyfrowy Bliźniak Sieci Firmowej (CoreDNS dual-stack, Mailpit, overlay `compose.twin.yml`, testy E2E `443` & `8443`) | `poa`, `project-ssot`, `new-project` |
+| [onitok-com/cli](https://github.com/onitok-com/cli) | Bezależnościowy operator CLI (`onitok init`, `doctor`, `tenant`, `cert export`, `line`) | `data-gateway`, `poa`, `secrets`, `project-ssot`, `new-project` |
+| [onitok-com/docs](https://github.com/onitok-com/docs) | Dokumentacja operatora i działu IT ([docs.onitok.com](https://docs.onitok.com/)) — DNS, TLS/CA, porty, CLI | `docs`, `plesk`, `project-ssot`, `new-project` |
 | [onitok-com/.github](https://github.com/onitok-com/.github) | Profil organizacji i kanoniczna mapa SSOT ekosystemu | `project-ssot`, `new-project` |
 
 ### Komponenty bazowe ekosystemu (ADOPT, bez duplikacji)
